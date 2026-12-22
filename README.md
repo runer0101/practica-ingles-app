@@ -37,8 +37,11 @@ La aplicación queda en `http://localhost:5173`.
 ```bash
 npm run build     # genera dist/
 npm run preview   # sirve la compilación localmente
-npm run deploy    # publica dist/ en la rama gh-pages
 ```
+
+El despliegue en GitHub Pages lo hace el workflow `.github/workflows/deploy.yml`: en cada push
+a `main` instala dependencias, ejecuta `npm run build` y publica `dist/` en
+`https://runer0101.github.io/practica-ingles-app/`.
 
 ## Estructura
 

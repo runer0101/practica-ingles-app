@@ -11,7 +11,7 @@
         </div>
         <div class="hero-image-container">
           <img
-            src="/images/imagen1.jpg"
+            :src="imagenUrl"
             alt="Aprendiendo Inglés - Ilustración Principal"
             class="home-banner-image"
             @error="onImageError"
@@ -70,6 +70,9 @@
 <script setup>
 // Importa 'ref' de Vue para crear variables reactivas.
 import { ref } from 'vue';
+
+// Ruta del banner bajo la base configurada en Vite (/practica-ingles-app/).
+const imagenUrl = import.meta.env.BASE_URL + 'images/imagen1.jpg';
 
 // Variable reactiva para controlar el mensaje de error si la imagen de banner no carga.
 const imageError = ref(false);

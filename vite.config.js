@@ -3,7 +3,7 @@ import vue from '@vitejs/plugin-vue'
 import { fileURLToPath, URL } from 'url'
 
 export default defineConfig({
-  base: '/project-english2/',
+  base: '/practica-ingles-app/',
   plugins: [vue()],
   resolve: {
     alias: {
