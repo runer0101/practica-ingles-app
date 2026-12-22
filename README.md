@@ -1,74 +1,62 @@
-# Project English 01
----
-## Visualizacion de proyecto en marcha
-[![Ver Proyecto en Vivo](https://img.shields.io/badge/Ver%20Proyecto-En%20Vivo-brightgreen)](https://runer0101.github.io/project-english2/)
----
+# Práctica de inglés
 
-## Primeros Pasos: Clonar y Ejecutar
+Aplicación web interactiva para practicar inglés: tiempos verbales, comparativos y superlativos, tabla de verbos y preguntas de práctica con su respuesta explicada.
 
-Este proyecto es una aplicación **Vue.js** construida con **Vite**. Sigue estos pasos para obtener una copia local y ponerla en marcha.
+**Demo en vivo:** [runer0101.github.io/practica-ingles-app](https://runer0101.github.io/practica-ingles-app/)
 
-### Prerrequisitos
+## Qué incluye
 
-Asegúrate de tener instalado:
+- **Simple Past** — ejercicios y explicación.
+- **Present Perfect** — ejercicios y explicación.
+- **Comparatives & Superlatives** — ejercicios y explicación.
+- **Verbos** — tabla de verbos con sus conjugaciones.
+- Práctica de preguntas y respuestas con los datos separados de la interfaz.
 
-* **Git**: Para clonar el repositorio.
-    * [Descargar e instalar Git](https://git-scm.com/downloads)
-* **Node.js** (versión 18.x o superior):
-    * [Descargar e instalar Node.js](https://nodejs.org/es/download/)
-* **npm** (incluido con Node.js) o **Yarn**:
-    * [Instalar Yarn (opcional)](https://classic.yarnpkg.com/en/docs/install)
+## Stack
 
-### Instalación
+- **Vue 3** con `<script setup>`
+- **Vue Router** para las rutas de cada tema
+- **Vite** como servidor de desarrollo y empaquetador
+- **gh-pages** para publicar en GitHub Pages
 
-1.  **Clonar el repositorio:**
-    ```bash
-    git clone [https://github.com/runer0101/project-english2.git](https://github.com/runer0101/project-english2.git)
-    ```
-2.  **Acceder al directorio del proyecto:**
-    ```bash
-    cd project-english2
-    ```
-3.  **Instalar las dependencias:**
-    ```bash
-    npm install
-    # o
-    # yarn install
-    ```
-4.  **[Si tu proyecto tiene un backend separado]:**
-    * Navega a la carpeta del backend (ej: `cd backend`).
-    * Instala sus dependencias (ej: `npm install`, `pip install -r requirements.txt`).
-    * Configura las variables de entorno si es necesario (ej: crea un `.env` con tus credenciales de base de datos).
+## Cómo ejecutarlo
 
----
+Requisitos: Node.js 18 o superior y npm.
 
-## Uso
+```bash
+git clone https://github.com/runer0101/practica-ingles-app.git
+cd practica-ingles-app
+npm install
+npm run dev
+```
 
-### Iniciar la Aplicación
+La aplicación queda en `http://localhost:5173`.
 
-1.  **[Si tienes un backend, inícialo primero en una nueva terminal (en su directorio):]**
-    ```bash
-    # Ejemplo para Node.js/Express:
-    npm start
-    # Ejemplo para Python/Django:
-    python manage.py runserver
-    ```
-2.  **Iniciar el desarrollo de la aplicación Vue (frontend):**
-    Abre una **nueva terminal** (o asegúrate de estar en la raíz del proyecto `project-english2`) y ejecuta:
-    ```bash
-    npm run dev
-    # o
-    # yarn dev
-    ```
-    La aplicación se abrirá en tu navegador, generalmente en `http://localhost:5173`.
+## Compilar y publicar
 
----
+```bash
+npm run build     # genera dist/
+npm run preview   # sirve la compilación localmente
+npm run deploy    # publica dist/ en la rama gh-pages
+```
 
-## Contacto
+## Estructura
 
-Si tienes alguna pregunta, puedes contactar al mantenedor del proyecto:
+```text
+index.html
+package.json
+vite.config.js
+public/
+src/
+  main.js
+  App.vue
+  router/index.js        # rutas de cada tema
+  views/                 # Home, Simple Past, Present Perfect, Comparatives, Verbs
+  components/            # cabecera, navegación, tarjetas, ejercicios
+  data/                  # datos de ejercicios, preguntas y verbos
+  assets/
+```
 
-* **GitHub**: [runer0101](https://github.com/runer0101)
-* **Email**: ccamachod6@gmail.com
+## Licencia
 
----
+MIT © Cesar Camacho Duran. Ver [LICENSE](LICENSE).
