@@ -11,8 +11,8 @@
     </thead>
     <tbody>
       <tr v-for="verb in verbs" :key="verb.base">
-        <td @click="speak(verb.base, 'en-US')" class="clickable-text">{{ verb.base }} <span class="speaker-icon">🔈</span></td>
-        <td @click="speak(verb.past, 'en-US')" class="clickable-text">{{ verb.past }} <span class="speaker-icon">🔈</span></td>
+        <td @click="speak(verb.base, 'en-US')" class="clickable-text">{{ verb.base }} <span class="speaker-icon mi" aria-hidden="true">volume_up</span></td>
+        <td @click="speak(verb.past, 'en-US')" class="clickable-text">{{ verb.past }} <span class="speaker-icon mi" aria-hidden="true">volume_up</span></td>
         <td>{{ verb.translation }}</td>
        
       </tr>

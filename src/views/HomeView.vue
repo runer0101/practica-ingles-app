@@ -28,7 +28,7 @@
       <h2 class="section-title">Elige un Tema para Empezar</h2>
       <div class="topic-cards-container">
         <router-link to="/verbs" class="topic-card">
-          <div class="topic-card-icon">📖</div>
+          <div class="topic-card-icon"><span class="mi" aria-hidden="true">menu_book</span></div>
           <div class="topic-card-content">
             <h3>Verbos (Reg. e Irreg.)</h3>
             <p>Listas y formación de verbos esenciales.</p>
@@ -37,7 +37,7 @@
         </router-link>
 
         <router-link to="/simple-past" class="topic-card">
-          <div class="topic-card-icon">🕰️</div>
+          <div class="topic-card-icon"><span class="mi" aria-hidden="true">history</span></div>
           <div class="topic-card-content">
             <h3>Pasado Simple</h3>
             <p>Habla sobre acciones completadas.</p>
@@ -46,7 +46,7 @@
         </router-link>
 
         <router-link to="/comparatives-superlatives" class="topic-card">
-          <div class="topic-card-icon">⚖️</div>
+          <div class="topic-card-icon"><span class="mi" aria-hidden="true">balance</span></div>
           <div class="topic-card-content">
             <h3>Comparativos y Superlativos</h3>
             <p>Compara y destaca cualidades.</p>
@@ -55,7 +55,7 @@
         </router-link>
 
         <router-link to="/present-perfect" class="topic-card">
-          <div class="topic-card-icon">⏳</div>
+          <div class="topic-card-icon"><span class="mi" aria-hidden="true">hourglass_top</span></div>
           <div class="topic-card-content">
             <h3>Presente Perfecto</h3>
             <p>Conecta el pasado con tus experiencias presentes.</p>
@@ -90,7 +90,7 @@ const onImageError = () => {
 /* --- Sección Hero --- */
 .hero-section {
   /* Fondo con degradado lineal, usando variables CSS globales o colores por defecto. */
-  background: linear-gradient(135deg, var(--primary-color-light, #e0f2fe) 0%, var(--primary-color, #4A90E2) 100%);
+  background: linear-gradient(135deg, var(--primary-color-deep-dark, #2a5a99) 0%, #2f68c0 100%);
   color: white; /* Color de texto para la sección hero. */
   padding: 50px 0; /* Padding vertical. El horizontal lo maneja el .container interno. */
   text-align: center; /* Centra el texto en móviles por defecto. */
@@ -128,12 +128,12 @@ const onImageError = () => {
   max-width: 550px; /* Ancho máximo. */
   margin: 0 auto 1.8em auto; /* Centrado y con margen inferior. */
   line-height: 1.65; /* Altura de línea. */
-  font-weight: 300; /* Peso de fuente ligero. */
+  font-weight: 400; /* Peso de fuente legible sobre el degradado. */
 }
 
 .btn-hero-cta {
   background-color: #ffffff; /* Fondo del botón. */
-  color: var(--primary-color-dark, #3c7ddb); /* Color del texto del botón. */
+  color: var(--primary-color-deep-dark, #2a5a99); /* Color del texto del botón. */
   padding: 0.75em 1.8em; /* Padding relativo. */
   font-size: clamp(0.95em, 2.2vw, 1.1em); /* Tamaño de fuente fluido. */
   font-weight: 600; /* Peso de la fuente. */

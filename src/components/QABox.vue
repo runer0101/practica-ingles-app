@@ -187,4 +187,22 @@ function handleAsk() {
   background-color: #08c440; /* Color del botón deshabilitado */
   cursor: not-allowed;
 }
+
+@media (max-width: 600px) {
+  #qa-area {
+    height: 320px;
+  }
+
+  #user-question {
+    min-width: 0;
+    padding: 9px 12px;
+    font-size: 0.95rem;
+  }
+
+  #ask-btn {
+    flex: none;
+    margin-left: 6px;
+    padding: 9px 14px;
+  }
+}
 </style>

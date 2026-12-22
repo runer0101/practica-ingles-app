@@ -267,6 +267,29 @@ footer.app-footer {
 footer.app-footer p { margin: 0; }
 
 
+/* === NAVEGACIÓN EN MÓVILES: UNA FILA DE PÍLDORAS DESPLAZABLE === */
+@media (max-width: 767px) {
+  nav.app-nav ul {
+    flex-direction: row;
+    flex-wrap: nowrap;
+    align-items: center;
+    overflow-x: auto;
+    gap: 0.25rem;
+    padding: 0.4rem 0.6rem;
+    -webkit-overflow-scrolling: touch;
+    scrollbar-width: none;
+  }
+  nav.app-nav ul::-webkit-scrollbar { display: none; }
+  nav.app-nav ul li { width: auto; flex: 0 0 auto; }
+  nav.app-nav ul li a {
+    border-bottom: none;
+    border-radius: 999px;
+    padding: 0.45rem 0.85rem;
+    font-size: 0.85em;
+    white-space: nowrap;
+  }
+}
+
 /* === MEDIA QUERIES PARA RESPONSIVIDAD === */
 /* Tablets (a partir de 768px) */
 @media (min-width: 768px) {
@@ -286,4 +309,24 @@ footer.app-footer p { margin: 0; }
   html { font-size: var(--base-font-size-desktop, 16px); }
   header.app-header h1 { font-size: 1.8em; }
   .card h2 { font-size: 1.75em; }
+}
+
+/* Iconos: Material Symbols Rounded (Google Fonts) */
+.mi {
+  font-family: 'Material Symbols Rounded';
+  font-weight: normal;
+  font-style: normal;
+  font-size: 1em;
+  line-height: 1;
+  letter-spacing: normal;
+  text-transform: none;
+  display: inline-block;
+  white-space: nowrap;
+  word-wrap: normal;
+  direction: ltr;
+  font-variation-settings: 'FILL' 0, 'wght' 500, 'GRAD' 0, 'opsz' 24;
+  -webkit-font-feature-settings: 'liga';
+  -webkit-font-smoothing: antialiased;
+  user-select: none;
+  vertical-align: -0.125em;
 }

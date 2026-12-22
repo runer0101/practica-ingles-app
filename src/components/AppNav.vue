@@ -36,7 +36,7 @@ defineProps({
    Aquí podrías añadir toques finales si es necesario. */
 @media (max-width: 767px) {
   .app-nav ul li a {
-    padding: 0.9rem 1rem; /* Un poco más de padding vertical en móviles para mejor tacto */
+    padding: 0.45rem 0.85rem; /* Píldoras compactas dentro de la fila desplazable */
   }
 }
 </style>

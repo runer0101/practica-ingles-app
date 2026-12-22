@@ -3,7 +3,7 @@
   <div class="exercise-item-card">
     <p class="exercise-text">
       <span v-html="exercise.text"></span>
-      <span @click="speak(exercise.text, 'en-US')" class="speaker-icon clickable-text exercise-speaker">🔈</span>
+      <span @click="speak(exercise.text, 'en-US')" class="speaker-icon clickable-text exercise-speaker mi" aria-hidden="true">volume_up</span>
     </p>
 
     <div class="answer-area">
@@ -32,7 +32,7 @@
 
     <p v-if="showCorrectAnswerAfterCheck && feedbackType === 'incorrect'" class="correct-answer-display">
       Respuesta correcta: <strong>{{ exercise.correctAnswer }}</strong>
-      <span @click="speak(exercise.correctAnswer, 'en-US')" class="speaker-icon clickable-text answer-speaker">🔈</span>
+      <span @click="speak(exercise.correctAnswer, 'en-US')" class="speaker-icon clickable-text answer-speaker mi" aria-hidden="true">volume_up</span>
     </p>
   </div>
 </template>
